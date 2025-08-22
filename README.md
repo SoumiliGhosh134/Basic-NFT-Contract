@@ -36,14 +36,6 @@ To provide a clean, secure, and easy-to-understand NFT implementation that serve
 - **Governance Integration**: Community-driven contract upgrades
 - **DeFi Integration**: Use NFTs as collateral in lending protocols
 
-## Contract Address
-
-**Testnet**: `ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM.basic-nft-contract`
-
-**Mainnet**: *To be deployed*
-
----
-
 ### Usage Instructions
 
 1. **Deploy the contract** to your preferred Stacks network
@@ -58,8 +50,10 @@ To provide a clean, secure, and easy-to-understand NFT implementation that serve
 - `get-owner(token-id)` - Get current owner of token
 - `get-token-metadata(token-id)` - Retrieve token metadata
 - `get-last-token-id()` - Get total number of minted tokens
-  
-contract address -ST32QV9NFH3XZD869BGZ726XK5QKWYSNY95BS2Q6B.BasicNFTContract
+## Contract Address
+
+**Testnet**: `ST32QV9NFH3XZD869BGZ726XK5QKWYSNY95BS2Q6B.BasicNFTContract`
+
 <img width="1460" height="912" alt="image" src="https://github.com/user-attachments/assets/c76f532e-2be3-44cb-a8d2-abb7d46cf077" />
 
 ---
